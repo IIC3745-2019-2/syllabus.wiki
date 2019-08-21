@@ -1,0 +1,14 @@
+# Lecturas para profundizar contenidos
+
+* Clase 0
+  * [Therac-25](https://en.wikipedia.org/wiki/Therac-25#Problem_description)
+  * [Ariane 5 launch accident](https://iansommerville.com/software-engineering-book/case-studies/ariane5/)
+  * [Hawaii false missile alert](https://en.wikipedia.org/wiki/2018_Hawaii_false_missile_alert)
+  * [Boeing 737 MAX groundings](https://en.wikipedia.org/wiki/Boeing_737_MAX_groundings)
+  * [Intention to fine British Airways £183.39m under GDPR for data breach](https://ico.org.uk/about-the-ico/news-and-events/news-and-blogs/2019/07/ico-announces-intention-to-fine-british-airways/)
+  * [Statement: Intention to fine Marriott International, Inc more than £99 million under GDPR for data breach](https://ico.org.uk/about-the-ico/news-and-events/news-and-blogs/2019/07/statement-intention-to-fine-marriott-international-inc-more-than-99-million-under-gdpr-for-data-breach/)
+  * [NASA Drops a Fokker Full of Dummies for Science](https://www.nasa.gov/langley/fokker-f28-crash-test-nasa)
+* Clase 1
+  * [Grace Hopper's Bug](https://www.atlasobscura.com/places/grace-hoppers-bug)
+* Clase 2
+  * [Awesome Mutation testing](https://github.com/theofidry/awesome-mutation-testing)
