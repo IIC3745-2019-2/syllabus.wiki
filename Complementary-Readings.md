@@ -12,3 +12,5 @@
   * [Grace Hopper's Bug](https://www.atlasobscura.com/places/grace-hoppers-bug)
 * Clase 2
   * [Awesome Mutation testing](https://github.com/theofidry/awesome-mutation-testing)
+* Clase 4
+  * [Version 1.6.13 published with malicious backdoor](https://github.com/rest-client/rest-client/issues/713)
