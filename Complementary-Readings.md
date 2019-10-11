@@ -16,6 +16,7 @@
   * [Version 1.6.13 published with malicious backdoor](https://github.com/rest-client/rest-client/issues/713)
 * Clase 12
   * [Why RSpec Tests Fail (and How To Fix Them)](https://medium.com/better-programming/why-rspec-tests-fail-and-how-to-fix-them-402f1c7dce16)
+  * [The Minitest Style Guide](https://minitest.rubystyle.guide/)
 * Charla Cornershop
   * [Uber to acquire grocery delivery startup Cornershop](https://techcrunch.com/2019/10/11/uber-to-acquire-grocery-delivery-startup-cornershop/)
 * Charla MACH
