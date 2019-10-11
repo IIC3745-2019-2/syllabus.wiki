@@ -14,3 +14,9 @@
   * [Awesome Mutation testing](https://github.com/theofidry/awesome-mutation-testing)
 * Clase 4
   * [Version 1.6.13 published with malicious backdoor](https://github.com/rest-client/rest-client/issues/713)
+* Clase 12
+  * [Why RSpec Tests Fail (and How To Fix Them)](https://medium.com/better-programming/why-rspec-tests-fail-and-how-to-fix-them-402f1c7dce16)
+* Charla Cornershop
+  * [Uber to acquire grocery delivery startup Cornershop](https://techcrunch.com/2019/10/11/uber-to-acquire-grocery-delivery-startup-cornershop/)
+* Charla MACH
+  * [BCI Uses New Relic to Ensure Its MACH Mobile Payment App Keeps Pace with Rapidly Expanding User Base](https://newrelic.com/case-studies/bci-mach)
