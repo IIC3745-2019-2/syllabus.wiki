@@ -21,3 +21,8 @@
   * [Uber to acquire grocery delivery startup Cornershop](https://techcrunch.com/2019/10/11/uber-to-acquire-grocery-delivery-startup-cornershop/)
 * Charla MACH
   * [BCI Uses New Relic to Ensure Its MACH Mobile Payment App Keeps Pace with Rapidly Expanding User Base](https://newrelic.com/case-studies/bci-mach)
+  * [Dividing frontend from backend is an antipattern](https://www.thoughtworks.com/insights/blog/dividing-frontend-backend-antipattern)
+  * [Refactoring](https://refactoring.com/)
+  * [Jeff Bezos’ 2 Pizza Rule](https://buffer.com/resources/small-teams-why-startups-often-win-against-google-and-facebook-the-science-behind-why-smaller-teams-get-more-done)
+  * [Spotify Engineering Culture - Part 1](https://vimeo.com/85490944)
+  * [Spotify Engineering Culture - Part 2](https://vimeo.com/94950270)
